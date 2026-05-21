@@ -1,0 +1,24 @@
+{
+  "name": "expense-tracker",
+  "version": "1.0.0",
+  "description": "A simple CLI expense tracker",
+  "main": "src/cli.js",
+  "bin": {
+    "expense-tracker": "./bin/expense-tracker.js"
+  },
+  "scripts": {
+    "start": "node bin/expense-tracker.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/elchopo7/expense-tracker.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/elchopo7/expense-tracker/issues"
+  },
+  "homepage": "https://github.com/elchopo7/expense-tracker#readme"
+}
